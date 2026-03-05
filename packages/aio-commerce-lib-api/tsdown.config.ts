@@ -15,4 +15,6 @@ import { mergeConfig } from "tsdown";
 
 export default mergeConfig(baseConfig, {
   entry: ["./source/index.ts", "./source/ky.ts", "./source/utils/index.ts"],
+  // Ensure clean output directory before build
+  clean: true,
 });
