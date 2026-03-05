@@ -1,0 +1,29 @@
+# @aio-commerce-sdk/scripting-utils
+
+## 0.2.1
+
+### Patch Changes
+
+- Updated dependencies [[`b3b41f5`](https://github.com/adobe/aio-commerce-sdk/commit/b3b41f576cf0341bbb4a19bb534bfe35fb562aad), [`b3b41f5`](https://github.com/adobe/aio-commerce-sdk/commit/b3b41f576cf0341bbb4a19bb534bfe35fb562aad), [`b7fb4da`](https://github.com/adobe/aio-commerce-sdk/commit/b7fb4da5b8a9f468d4c33a25194dcc0a6e4d16a1)]:
+  - @adobe/aio-commerce-lib-core@0.6.1
+
+## 0.2.0
+
+### Minor Changes
+
+- [#217](https://github.com/adobe/aio-commerce-sdk/pull/217) [`6063a97`](https://github.com/adobe/aio-commerce-sdk/commit/6063a97299c9b44f663314420b59cee7998b2f89) Thanks [@iivvaannxx](https://github.com/iivvaannxx)! - Added env utilities and `limits` configuration to `ExtConfig`.
+
+## 0.1.2
+
+### Patch Changes
+
+- [#227](https://github.com/adobe/aio-commerce-sdk/pull/227) [`042a6e1`](https://github.com/adobe/aio-commerce-sdk/commit/042a6e15038a5a5d5142e33dc41ff2305e1a66d1) Thanks [@iivvaannxx](https://github.com/iivvaannxx)! - Fix missing workspace dependency
+
+- Updated dependencies [[`f2b6f34`](https://github.com/adobe/aio-commerce-sdk/commit/f2b6f34709a5adcca93b852b5855cb6b1c852312), [`f2b6f34`](https://github.com/adobe/aio-commerce-sdk/commit/f2b6f34709a5adcca93b852b5855cb6b1c852312)]:
+  - @adobe/aio-commerce-lib-core@0.6.0
+
+## 0.1.1
+
+### Patch Changes
+
+- [#181](https://github.com/adobe/aio-commerce-sdk/pull/181) [`3bbc49e`](https://github.com/adobe/aio-commerce-sdk/commit/3bbc49e9fe1757cba9838417d8b7f3d0e9b38f63) Thanks [@iivvaannxx](https://github.com/iivvaannxx)! - Remove `find-up` dependency

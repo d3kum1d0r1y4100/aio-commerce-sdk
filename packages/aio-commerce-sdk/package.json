@@ -1,0 +1,113 @@
+{
+  "name": "@adobe/aio-commerce-sdk",
+  "type": "module",
+  "author": "Adobe Inc.",
+  "version": "0.7.3",
+  "private": false,
+  "engines": {
+    "node": ">=20 <=24"
+  },
+  "license": "Apache-2.0",
+  "description": "Utilities for Adobe Commerce apps deployed in Adobe App Builder.",
+  "keywords": [
+    "aio",
+    "adobe-io",
+    "commerce",
+    "adobe-commerce",
+    "adobe-commerce-sdk",
+    "aio-commerce-sdk"
+  ],
+  "bugs": {
+    "url": "https://github.com/adobe/aio-commerce-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adobe/aio-commerce-sdk.git"
+  },
+  "exports": {
+    "./api": {
+      "import": {
+        "types": "./dist/es/api/index.d.mts",
+        "default": "./dist/es/api/index.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/api/index.d.cts",
+        "default": "./dist/cjs/api/index.cjs"
+      }
+    },
+    "./api/*": {
+      "import": {
+        "types": "./dist/es/api/*.d.mts",
+        "default": "./dist/es/api/*.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/api/*.d.cts",
+        "default": "./dist/cjs/api/*.cjs"
+      }
+    },
+    "./events/*": {
+      "import": {
+        "types": "./dist/es/events/*.d.mts",
+        "default": "./dist/es/events/*.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/events/*.d.cts",
+        "default": "./dist/cjs/events/*.cjs"
+      }
+    },
+    "./core/*": {
+      "import": {
+        "types": "./dist/es/core/*.d.mts",
+        "default": "./dist/es/core/*.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/core/*.d.cts",
+        "default": "./dist/cjs/core/*.cjs"
+      }
+    },
+    "./*": {
+      "import": {
+        "types": "./dist/es/*.d.mts",
+        "default": "./dist/es/*.mjs"
+      },
+      "require": {
+        "types": "./dist/cjs/*.d.cts",
+        "default": "./dist/cjs/*.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "package.json",
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "pack": "pnpm pack",
+    "publint": "publint",
+    "assist": "biome check --formatter-enabled=false --linter-enabled=false --assist-enabled=true --no-errors-on-unmatched",
+    "assist:apply": "biome check --write --formatter-enabled=false --linter-enabled=false --assist-enabled=true --no-errors-on-unmatched",
+    "check:ci": "biome ci --formatter-enabled=true --linter-enabled=true --assist-enabled=true --no-errors-on-unmatched",
+    "format": "biome format --write --no-errors-on-unmatched",
+    "format:markdown": "prettier --no-error-on-unmatched-pattern --write '**/*.md' \"!**/{CODE_OF_CONDUCT.md,COPYRIGHT,LICENSE,SECURITY.md,CONTRIBUTING.md}\"",
+    "format:check": "biome format --no-errors-on-unmatched",
+    "lint": "biome lint --no-errors-on-unmatched",
+    "lint:fix": "biome lint --write --no-errors-on-unmatched",
+    "typecheck": "tsc --noEmit && echo '✅ No type errors found.'"
+  },
+  "dependencies": {
+    "@adobe/aio-commerce-lib-auth": "workspace:*",
+    "@adobe/aio-commerce-lib-core": "workspace:*",
+    "@adobe/aio-commerce-lib-api": "workspace:*",
+    "@adobe/aio-commerce-lib-events": "workspace:*",
+    "type-fest": "catalog:"
+  },
+  "devDependencies": {
+    "@aio-commerce-sdk/config-tsdown": "workspace:*",
+    "@aio-commerce-sdk/config-typescript": "workspace:*",
+    "typescript": "catalog:"
+  },
+  "sideEffects": false
+}
